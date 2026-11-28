@@ -1,8 +1,13 @@
 import sqlite3
-
+import bcrypt
 
 from src.config import DB_FILE
 from src.utils.logger import logger
+
+
+
+
+    
 
 
 def get_connection():
@@ -47,4 +52,38 @@ def init_db():
         logger.error(f"Database initialization failed: {e}", exc_info=True)
     finally:
         conn.close()
+
+
+
+
+def create_user(username:str, plain_text_password:str)-> bool:
+
+    conn=get_connection()
+    cursor=conn.cursor()
+
+    try:
+
+       # 1. Generate a salt and hash the password
+       # bcrypt requires bytes, so we encode the password first
+        salt=bcrypt.gensalt()
+        hashed_password_bytes=bcrypt.hashpw(plain_text_password.encode('utf-8'),salt)
+
+        hashed_password_str= hashed_password_bytes.decode('utf-8')
+
+        #Insert into database
+        cursor.execute(
+            "INSERT INTO users (username, password_hash) VALUES (?,?)",
+            (username,hashed_password_str)
+        )
+        conn.commit()
+        return True
+    except sqlite3.IntegrityError:
+        #TRiggers if username not unique
+        return False
+    except Exception as e:
+        logger.error(f"Error creating user: {e}", exc_info=True)
+        return False
+    finally:
+        conn.close()
+
 

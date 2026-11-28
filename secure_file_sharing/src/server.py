@@ -6,7 +6,7 @@ from src.utils.logger import logger
 # Import our new HTTP classes!
 from src.http.request import HTTPRequest
 from src.http.router import Router
-from src.handlers import handle_home,handle_secret,handle_upload_stub, handle_about
+from src.handlers import handle_home,handle_secret,handle_upload_stub, handle_about, handle_register
 
 
 def start_server():
@@ -17,6 +17,8 @@ def start_server():
     router.add_route("GET", "/secret", handle_secret)
     router.add_route("POST","/upload", handle_upload_stub)
     router.add_route("GET","/about", handle_about)
+    router.add_route("GET","/register", handle_register)
+    router.add_route("POST","/register", handle_register)
 
 
 
@@ -64,10 +66,15 @@ def start_server():
                 client_socket.close()
                 logger.info("Client connection closed.")
 
+
+    except socket.timeout:
+            # Normal when a browser opens an idle pre-connection and sends nothing
+            logger.debug(f"Client {client_address} timed out (no data sent).")
     except KeyboardInterrupt:
         logger.info("Server manually stopped.")
+    
     except Exception as e:
-        logger.error(f"Server error: {e}", exc_info=True)
+        logger.error(f"Error handling client: {e}", exc_info=True)
     finally:
         # Shut down the main server socket
         server_socket.close()
