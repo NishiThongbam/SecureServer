@@ -1,12 +1,12 @@
 # src/server.py
 import socket
-from src.config import HOST, PORT, MAX_CONNECTIONS
+from src.config import HOST, PORT, MAX_CONNECTIONS, MAX_UPLOAD_SIZE
 from src.utils.logger import logger
 
 # Import our new HTTP classes!
 from src.http.request import HTTPRequest
 from src.http.router import Router
-from src.handlers import handle_home,handle_secret,handle_upload_stub, handle_about, handle_register
+from src.handlers import handle_home,handle_login,handle_secret,handle_upload_stub, handle_about, handle_register, handle_favicon
 
 
 def start_server():
@@ -19,6 +19,9 @@ def start_server():
     router.add_route("GET","/about", handle_about)
     router.add_route("GET","/register", handle_register)
     router.add_route("POST","/register", handle_register)
+    router.add_route("GET", "/login", handle_login)
+    router.add_route("POST", "/login", handle_login)
+    router.add_route("GET", "/favicon.ico", handle_favicon)
 
 
 
@@ -47,7 +50,7 @@ def start_server():
 
             try:
                 # 5a. Receive data
-                data = client_socket.recv(1024)
+                data = receive_full_request(client_socket)
                 if not data:
                     continue # If browser sent nothing, skip to the next loop
 
@@ -79,3 +82,43 @@ def start_server():
         # Shut down the main server socket
         server_socket.close()
         logger.info("Server socket closed.")
+
+def receive_full_request(client_socket) -> bytes:
+    """Reads the full HTTP headers and body using Content-Length."""
+    buffer = b""
+
+    while b"\r\n\r\n" not in buffer:
+        chunk = client_socket.recv(4096)
+        if not chunk:
+            return buffer
+        buffer += chunk
+        if len(buffer) > 16384:
+            break
+
+    if b"\r\n\r\n" not in buffer:
+        return buffer
+
+    header_bytes, body_bytes = buffer.split(b"\r\n\r\n", 1)
+    header_text = header_bytes.decode("utf-8", errors="replace")
+
+    content_length = 0
+    for line in header_text.split("\r\n")[1:]:
+        if line.strip().lower().startswith("content-length:"):
+            try:
+                content_length = int(line.split(":", 1)[1].strip())
+            except ValueError:
+                content_length = 0
+            break
+
+    if content_length > MAX_UPLOAD_SIZE:
+        raise ValueError("Payload too large")
+
+    while len(body_bytes) < content_length:
+        remaining = content_length - len(body_bytes)
+        chunk = client_socket.recv(min(4096, remaining))
+        if not chunk:
+            break
+        body_bytes += chunk
+
+    # MUST return header_bytes + separator + body_bytes (NOT buffer)
+    return header_bytes + b"\r\n\r\n" + body_bytes

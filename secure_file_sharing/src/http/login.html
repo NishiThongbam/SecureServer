@@ -1,0 +1,29 @@
+<!-- public/login.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Secure File Share</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 50px auto; max-width: 400px; }
+        .card { border: 1px solid #ccc; padding: 24px; border-radius: 8px; }
+        input { width: 100%; padding: 8px; margin: 6px 0 16px; box-sizing: border-box; }
+        button { width: 100%; padding: 10px; background: #2c3e50; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Log In</h2>
+        <form action="/login" method="POST">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Login</button>
+        </form>
+        <p><a href="/register">Need an account? Register</a></p>
+    </div>
+</body>
+</html>

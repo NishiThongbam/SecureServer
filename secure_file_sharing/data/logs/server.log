@@ -952,3 +952,991 @@ TimeoutError: timed out
 2026-11-28 22:36:28,196 - FileServer - INFO - Server manually stopped.
 2026-11-28 22:36:28,196 - FileServer - INFO - Server socket closed.
 2026-11-28 22:36:28,197 - FileServer - INFO - Server shutting down. 
+2026-11-29 21:22:36,825 - FileServer - INFO - Initializing Secure File Sharing Server...
+2026-11-29 21:22:36,826 - FileServer - DEBUG - MAx COnnections Possible: 5
+2026-11-29 21:22:36,826 - FileServer - INFO - Initializing databse schema...
+2026-11-29 21:22:36,832 - FileServer - INFO - Database table created successfully
+2026-11-29 21:22:36,832 - FileServer - DEBUG - Route added: GET /
+2026-11-29 21:22:36,832 - FileServer - DEBUG - Route added: GET /secret
+2026-11-29 21:22:36,832 - FileServer - DEBUG - Route added: POST /upload
+2026-11-29 21:22:36,832 - FileServer - DEBUG - Route added: GET /about
+2026-11-29 21:22:36,832 - FileServer - DEBUG - Route added: GET /register
+2026-11-29 21:22:36,832 - FileServer - DEBUG - Route added: POST /register
+2026-11-29 21:22:36,833 - FileServer - DEBUG - Route added: GET /login
+2026-11-29 21:22:36,833 - FileServer - DEBUG - Route added: POST /login
+2026-11-29 21:22:36,834 - FileServer - INFO - Server is now listening on 127.0.0.1:8080
+2026-11-29 21:22:36,834 - FileServer - INFO - Waiting for a client to connect...
+2026-11-29 21:23:35,027 - FileServer - INFO - Connection established with ('127.0.0.1', 49671)
+2026-11-29 21:23:35,032 - FileServer - INFO - Client connection closed.
+2026-11-29 21:23:35,039 - FileServer - INFO - Connection established with ('127.0.0.1', 54567)
+2026-11-29 21:23:37,037 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 52, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:23:37,049 - FileServer - INFO - Client connection closed.
+2026-11-29 21:23:37,049 - FileServer - INFO - Connection established with ('127.0.0.1', 54830)
+2026-11-29 21:23:39,056 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 52, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:23:39,058 - FileServer - INFO - Client connection closed.
+2026-11-29 21:23:55,728 - FileServer - INFO - Connection established with ('127.0.0.1', 57692)
+2026-11-29 21:23:55,748 - FileServer - INFO - Client connection closed.
+2026-11-29 21:23:55,748 - FileServer - INFO - Connection established with ('127.0.0.1', 54231)
+2026-11-29 21:23:55,784 - FileServer - WARNING - 404 Not Found: GET /favicon.ico
+2026-11-29 21:23:55,784 - FileServer - INFO - Client connection closed.
+2026-11-29 21:25:24,897 - FileServer - INFO - Connection established with ('127.0.0.1', 60605)
+2026-11-29 21:25:24,902 - FileServer - INFO - Client connection closed.
+2026-11-29 21:25:24,906 - FileServer - INFO - Connection established with ('127.0.0.1', 54960)
+2026-11-29 21:25:26,905 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 52, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:25:26,906 - FileServer - INFO - Client connection closed.
+2026-11-29 21:25:26,906 - FileServer - INFO - Connection established with ('127.0.0.1', 56074)
+2026-11-29 21:25:28,911 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 52, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:25:28,912 - FileServer - INFO - Client connection closed.
+2026-11-29 21:25:32,933 - FileServer - INFO - Server manually stopped.
+2026-11-29 21:25:32,933 - FileServer - INFO - Server socket closed.
+2026-11-29 21:25:32,933 - FileServer - INFO - Server shutting down. 
+2026-11-29 21:25:34,719 - FileServer - INFO - Initializing Secure File Sharing Server...
+2026-11-29 21:25:34,720 - FileServer - DEBUG - MAx COnnections Possible: 5
+2026-11-29 21:25:34,720 - FileServer - INFO - Initializing databse schema...
+2026-11-29 21:25:34,720 - FileServer - INFO - Database table created successfully
+2026-11-29 21:25:34,720 - FileServer - DEBUG - Route added: GET /
+2026-11-29 21:25:34,720 - FileServer - DEBUG - Route added: GET /secret
+2026-11-29 21:25:34,721 - FileServer - DEBUG - Route added: POST /upload
+2026-11-29 21:25:34,721 - FileServer - DEBUG - Route added: GET /about
+2026-11-29 21:25:34,721 - FileServer - DEBUG - Route added: GET /register
+2026-11-29 21:25:34,721 - FileServer - DEBUG - Route added: POST /register
+2026-11-29 21:25:34,721 - FileServer - DEBUG - Route added: GET /login
+2026-11-29 21:25:34,721 - FileServer - DEBUG - Route added: POST /login
+2026-11-29 21:25:34,722 - FileServer - INFO - Server is now listening on 127.0.0.1:8080
+2026-11-29 21:25:34,722 - FileServer - INFO - Waiting for a client to connect...
+2026-11-29 21:25:38,038 - FileServer - INFO - Connection established with ('127.0.0.1', 49152)
+2026-11-29 21:25:38,041 - FileServer - INFO - Client connection closed.
+2026-11-29 21:25:38,042 - FileServer - INFO - Connection established with ('127.0.0.1', 59289)
+2026-11-29 21:25:40,045 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 52, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:25:40,052 - FileServer - INFO - Client connection closed.
+2026-11-29 21:25:43,619 - FileServer - INFO - Connection established with ('127.0.0.1', 55441)
+2026-11-29 21:25:43,622 - FileServer - WARNING - 404 Not Found: GET /home
+2026-11-29 21:25:43,622 - FileServer - INFO - Client connection closed.
+2026-11-29 21:25:43,627 - FileServer - INFO - Connection established with ('127.0.0.1', 57081)
+2026-11-29 21:25:45,637 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 52, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:25:45,638 - FileServer - INFO - Client connection closed.
+2026-11-29 21:25:45,638 - FileServer - INFO - Connection established with ('127.0.0.1', 64035)
+2026-11-29 21:25:47,643 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 52, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:25:47,644 - FileServer - INFO - Client connection closed.
+2026-11-29 21:27:04,110 - FileServer - INFO - Server manually stopped.
+2026-11-29 21:27:04,111 - FileServer - INFO - Server socket closed.
+2026-11-29 21:27:04,111 - FileServer - INFO - Server shutting down. 
+2026-11-29 21:27:38,513 - FileServer - INFO - Initializing Secure File Sharing Server...
+2026-11-29 21:27:38,513 - FileServer - DEBUG - MAx COnnections Possible: 5
+2026-11-29 21:27:38,513 - FileServer - INFO - Initializing databse schema...
+2026-11-29 21:27:38,514 - FileServer - INFO - Database table created successfully
+2026-11-29 21:27:38,514 - FileServer - DEBUG - Route added: GET /
+2026-11-29 21:27:38,515 - FileServer - DEBUG - Route added: GET /secret
+2026-11-29 21:27:38,515 - FileServer - DEBUG - Route added: POST /upload
+2026-11-29 21:27:38,515 - FileServer - DEBUG - Route added: GET /about
+2026-11-29 21:27:38,515 - FileServer - DEBUG - Route added: GET /register
+2026-11-29 21:27:38,515 - FileServer - DEBUG - Route added: POST /register
+2026-11-29 21:27:38,515 - FileServer - DEBUG - Route added: GET /login
+2026-11-29 21:27:38,515 - FileServer - DEBUG - Route added: POST /login
+2026-11-29 21:27:38,515 - FileServer - DEBUG - Route added: GET /favicon.ico
+2026-11-29 21:27:38,516 - FileServer - INFO - Server is now listening on 127.0.0.1:8080
+2026-11-29 21:27:38,516 - FileServer - INFO - Waiting for a client to connect...
+2026-11-29 21:27:42,568 - FileServer - INFO - Connection established with ('127.0.0.1', 62329)
+2026-11-29 21:27:42,576 - FileServer - WARNING - 404 Not Found: GET /home
+2026-11-29 21:27:42,577 - FileServer - INFO - Client connection closed.
+2026-11-29 21:27:42,581 - FileServer - INFO - Connection established with ('127.0.0.1', 55797)
+2026-11-29 21:27:44,597 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:27:44,616 - FileServer - INFO - Client connection closed.
+2026-11-29 21:27:44,616 - FileServer - INFO - Connection established with ('127.0.0.1', 55506)
+2026-11-29 21:27:46,618 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:27:46,619 - FileServer - INFO - Client connection closed.
+2026-11-29 21:28:34,422 - FileServer - INFO - Connection established with ('127.0.0.1', 55587)
+2026-11-29 21:28:34,430 - FileServer - INFO - Client connection closed.
+2026-11-29 21:28:34,436 - FileServer - INFO - Connection established with ('127.0.0.1', 53451)
+2026-11-29 21:28:36,444 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:28:36,445 - FileServer - INFO - Client connection closed.
+2026-11-29 21:28:36,445 - FileServer - INFO - Connection established with ('127.0.0.1', 59980)
+2026-11-29 21:28:38,457 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:28:38,459 - FileServer - INFO - Client connection closed.
+2026-11-29 21:28:58,675 - FileServer - INFO - Connection established with ('127.0.0.1', 61794)
+2026-11-29 21:28:58,679 - FileServer - ERROR - File not found: D:\MCA Project\secure_file_sharing\public\login.html
+2026-11-29 21:28:58,679 - FileServer - INFO - Client connection closed.
+2026-11-29 21:28:58,691 - FileServer - INFO - Connection established with ('127.0.0.1', 61321)
+2026-11-29 21:29:00,694 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:29:00,696 - FileServer - INFO - Client connection closed.
+2026-11-29 21:29:00,697 - FileServer - INFO - Connection established with ('127.0.0.1', 65166)
+2026-11-29 21:29:02,709 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:29:02,711 - FileServer - INFO - Client connection closed.
+2026-11-29 21:29:34,948 - FileServer - INFO - Server manually stopped.
+2026-11-29 21:29:34,949 - FileServer - INFO - Server socket closed.
+2026-11-29 21:29:34,949 - FileServer - INFO - Server shutting down. 
+2026-11-29 21:32:02,195 - FileServer - INFO - Initializing Secure File Sharing Server...
+2026-11-29 21:32:02,195 - FileServer - DEBUG - MAx COnnections Possible: 5
+2026-11-29 21:32:02,195 - FileServer - INFO - Initializing databse schema...
+2026-11-29 21:32:02,196 - FileServer - INFO - Database table created successfully
+2026-11-29 21:32:02,196 - FileServer - DEBUG - Route added: GET /
+2026-11-29 21:32:02,196 - FileServer - DEBUG - Route added: GET /secret
+2026-11-29 21:32:02,196 - FileServer - DEBUG - Route added: POST /upload
+2026-11-29 21:32:02,197 - FileServer - DEBUG - Route added: GET /about
+2026-11-29 21:32:02,197 - FileServer - DEBUG - Route added: GET /register
+2026-11-29 21:32:02,197 - FileServer - DEBUG - Route added: POST /register
+2026-11-29 21:32:02,197 - FileServer - DEBUG - Route added: GET /login
+2026-11-29 21:32:02,197 - FileServer - DEBUG - Route added: POST /login
+2026-11-29 21:32:02,197 - FileServer - DEBUG - Route added: GET /favicon.ico
+2026-11-29 21:32:02,198 - FileServer - INFO - Server is now listening on 127.0.0.1:8080
+2026-11-29 21:32:02,198 - FileServer - INFO - Waiting for a client to connect...
+2026-11-29 21:32:10,888 - FileServer - INFO - Connection established with ('127.0.0.1', 63404)
+2026-11-29 21:32:10,898 - FileServer - INFO - Client connection closed.
+2026-11-29 21:32:12,514 - FileServer - INFO - Connection established with ('127.0.0.1', 52905)
+2026-11-29 21:32:14,513 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:32:14,535 - FileServer - INFO - Client connection closed.
+2026-11-29 21:32:41,596 - FileServer - INFO - Connection established with ('127.0.0.1', 54354)
+2026-11-29 21:32:41,603 - FileServer - INFO - Client connection closed.
+2026-11-29 21:32:41,614 - FileServer - INFO - Connection established with ('127.0.0.1', 64808)
+2026-11-29 21:32:43,622 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:32:43,623 - FileServer - INFO - Client connection closed.
+2026-11-29 21:32:43,624 - FileServer - INFO - Connection established with ('127.0.0.1', 53718)
+2026-11-29 21:32:45,633 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:32:45,636 - FileServer - INFO - Client connection closed.
+2026-11-29 21:33:03,603 - FileServer - INFO - Connection established with ('127.0.0.1', 55803)
+2026-11-29 21:33:03,611 - FileServer - INFO - Client connection closed.
+2026-11-29 21:33:05,655 - FileServer - INFO - Connection established with ('127.0.0.1', 61460)
+2026-11-29 21:33:05,709 - FileServer - INFO - Client connection closed.
+2026-11-29 21:33:05,709 - FileServer - INFO - Connection established with ('127.0.0.1', 57069)
+2026-11-29 21:33:07,709 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:33:07,709 - FileServer - INFO - Client connection closed.
+2026-11-29 21:36:49,490 - FileServer - INFO - Connection established with ('127.0.0.1', 51717)
+2026-11-29 21:36:49,499 - FileServer - INFO - Client connection closed.
+2026-11-29 21:36:49,507 - FileServer - INFO - Connection established with ('127.0.0.1', 54928)
+2026-11-29 21:36:51,514 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:36:51,515 - FileServer - INFO - Client connection closed.
+2026-11-29 21:36:51,515 - FileServer - INFO - Connection established with ('127.0.0.1', 50767)
+2026-11-29 21:36:53,519 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:36:53,520 - FileServer - INFO - Client connection closed.
+2026-11-29 21:38:06,941 - FileServer - INFO - Server manually stopped.
+2026-11-29 21:38:06,942 - FileServer - INFO - Server socket closed.
+2026-11-29 21:38:06,942 - FileServer - INFO - Server shutting down. 
+2026-11-29 21:39:15,421 - FileServer - INFO - Initializing Secure File Sharing Server...
+2026-11-29 21:39:15,421 - FileServer - DEBUG - MAx COnnections Possible: 5
+2026-11-29 21:39:15,421 - FileServer - INFO - Initializing databse schema...
+2026-11-29 21:39:15,422 - FileServer - INFO - Database table created successfully
+2026-11-29 21:39:15,422 - FileServer - DEBUG - Route added: GET /
+2026-11-29 21:39:15,422 - FileServer - DEBUG - Route added: GET /secret
+2026-11-29 21:39:15,422 - FileServer - DEBUG - Route added: POST /upload
+2026-11-29 21:39:15,422 - FileServer - DEBUG - Route added: GET /about
+2026-11-29 21:39:15,422 - FileServer - DEBUG - Route added: GET /register
+2026-11-29 21:39:15,422 - FileServer - DEBUG - Route added: POST /register
+2026-11-29 21:39:15,422 - FileServer - DEBUG - Route added: GET /login
+2026-11-29 21:39:15,422 - FileServer - DEBUG - Route added: POST /login
+2026-11-29 21:39:15,422 - FileServer - DEBUG - Route added: GET /favicon.ico
+2026-11-29 21:39:15,423 - FileServer - INFO - Server is now listening on 127.0.0.1:8080
+2026-11-29 21:39:15,423 - FileServer - INFO - Waiting for a client to connect...
+2026-11-29 21:39:18,960 - FileServer - INFO - Connection established with ('127.0.0.1', 52586)
+2026-11-29 21:39:18,967 - FileServer - INFO - Client connection closed.
+2026-11-29 21:39:18,971 - FileServer - INFO - Connection established with ('127.0.0.1', 53917)
+2026-11-29 21:39:20,975 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:39:20,989 - FileServer - INFO - Client connection closed.
+2026-11-29 21:39:20,990 - FileServer - INFO - Connection established with ('127.0.0.1', 51907)
+2026-11-29 21:39:22,987 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:39:22,989 - FileServer - INFO - Client connection closed.
+2026-11-29 21:39:26,208 - FileServer - INFO - Connection established with ('127.0.0.1', 57611)
+2026-11-29 21:39:26,215 - FileServer - INFO - Client connection closed.
+2026-11-29 21:39:27,672 - FileServer - INFO - Connection established with ('127.0.0.1', 59450)
+2026-11-29 21:39:27,679 - FileServer - INFO - Client connection closed.
+2026-11-29 21:39:27,684 - FileServer - INFO - Connection established with ('127.0.0.1', 49670)
+2026-11-29 21:39:29,693 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:39:29,695 - FileServer - INFO - Client connection closed.
+2026-11-29 21:39:29,696 - FileServer - INFO - Connection established with ('127.0.0.1', 51731)
+2026-11-29 21:39:31,698 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:39:31,700 - FileServer - INFO - Client connection closed.
+2026-11-29 21:39:32,414 - FileServer - INFO - Connection established with ('127.0.0.1', 61236)
+2026-11-29 21:39:32,635 - FileServer - ERROR - File not found: D:\MCA Project\secure_file_sharing\public\login.html
+2026-11-29 21:39:32,636 - FileServer - INFO - Client connection closed.
+2026-11-29 21:39:32,636 - FileServer - INFO - Connection established with ('127.0.0.1', 60889)
+2026-11-29 21:39:34,637 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:39:34,638 - FileServer - INFO - Client connection closed.
+2026-11-29 21:40:43,036 - FileServer - INFO - Server manually stopped.
+2026-11-29 21:40:43,036 - FileServer - INFO - Server socket closed.
+2026-11-29 21:40:43,037 - FileServer - INFO - Server shutting down. 
+2026-11-29 21:40:44,637 - FileServer - INFO - Initializing Secure File Sharing Server...
+2026-11-29 21:40:44,637 - FileServer - DEBUG - MAx COnnections Possible: 5
+2026-11-29 21:40:44,637 - FileServer - INFO - Initializing databse schema...
+2026-11-29 21:40:44,638 - FileServer - INFO - Database table created successfully
+2026-11-29 21:40:44,638 - FileServer - DEBUG - Route added: GET /
+2026-11-29 21:40:44,638 - FileServer - DEBUG - Route added: GET /secret
+2026-11-29 21:40:44,638 - FileServer - DEBUG - Route added: POST /upload
+2026-11-29 21:40:44,638 - FileServer - DEBUG - Route added: GET /about
+2026-11-29 21:40:44,638 - FileServer - DEBUG - Route added: GET /register
+2026-11-29 21:40:44,638 - FileServer - DEBUG - Route added: POST /register
+2026-11-29 21:40:44,638 - FileServer - DEBUG - Route added: GET /login
+2026-11-29 21:40:44,638 - FileServer - DEBUG - Route added: POST /login
+2026-11-29 21:40:44,638 - FileServer - DEBUG - Route added: GET /favicon.ico
+2026-11-29 21:40:44,639 - FileServer - INFO - Server is now listening on 127.0.0.1:8080
+2026-11-29 21:40:44,639 - FileServer - INFO - Waiting for a client to connect...
+2026-11-29 21:40:46,374 - FileServer - INFO - Connection established with ('127.0.0.1', 54557)
+2026-11-29 21:40:46,379 - FileServer - INFO - Client connection closed.
+2026-11-29 21:40:46,384 - FileServer - INFO - Connection established with ('127.0.0.1', 54785)
+2026-11-29 21:40:48,387 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:40:48,397 - FileServer - INFO - Client connection closed.
+2026-11-29 21:40:48,397 - FileServer - INFO - Connection established with ('127.0.0.1', 57566)
+2026-11-29 21:40:50,398 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:40:50,400 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:02,504 - FileServer - INFO - Connection established with ('127.0.0.1', 59248)
+2026-11-29 21:41:02,512 - FileServer - DEBUG - Parsed Form Data: {'username': 'Nishi', 'password': 'nsihi'}
+2026-11-29 21:41:02,515 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:02,516 - FileServer - INFO - Connection established with ('127.0.0.1', 60776)
+2026-11-29 21:41:04,529 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:41:04,531 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:19,040 - FileServer - INFO - Connection established with ('127.0.0.1', 50946)
+2026-11-29 21:41:19,047 - FileServer - DEBUG - Parsed Form Data: {'username': 'Nishi', 'password': 'nsihi'}
+2026-11-29 21:41:19,048 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:19,056 - FileServer - INFO - Connection established with ('127.0.0.1', 51314)
+2026-11-29 21:41:21,054 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:41:21,056 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:21,056 - FileServer - INFO - Connection established with ('127.0.0.1', 55497)
+2026-11-29 21:41:23,057 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:41:23,058 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:25,228 - FileServer - INFO - Connection established with ('127.0.0.1', 58452)
+2026-11-29 21:41:27,236 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:41:27,237 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:27,268 - FileServer - INFO - Connection established with ('127.0.0.1', 64001)
+2026-11-29 21:41:27,274 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:27,281 - FileServer - INFO - Connection established with ('127.0.0.1', 57685)
+2026-11-29 21:41:29,279 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:41:29,281 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:29,282 - FileServer - INFO - Connection established with ('127.0.0.1', 60889)
+2026-11-29 21:41:31,284 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:41:31,286 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:34,451 - FileServer - INFO - Connection established with ('127.0.0.1', 50896)
+2026-11-29 21:41:34,459 - FileServer - DEBUG - Parsed Form Data: {'username': 'Nishi', 'password': 'Nishi'}
+2026-11-29 21:41:34,677 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:34,678 - FileServer - INFO - Connection established with ('127.0.0.1', 64655)
+2026-11-29 21:41:36,683 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:41:36,684 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:47,431 - FileServer - INFO - Connection established with ('127.0.0.1', 60595)
+2026-11-29 21:41:49,440 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:41:49,442 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:49,549 - FileServer - INFO - Connection established with ('127.0.0.1', 53644)
+2026-11-29 21:41:49,556 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:49,562 - FileServer - INFO - Connection established with ('127.0.0.1', 49172)
+2026-11-29 21:41:51,570 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:41:51,571 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:51,572 - FileServer - INFO - Connection established with ('127.0.0.1', 63671)
+2026-11-29 21:41:53,577 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = client_socket.recv(1024)
+TimeoutError: timed out
+2026-11-29 21:41:53,579 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:55,246 - FileServer - INFO - Connection established with ('127.0.0.1', 62297)
+2026-11-29 21:41:55,251 - FileServer - DEBUG - Parsed Form Data: {'username': 'Nishi', 'password': 'Nishi'}
+2026-11-29 21:41:55,463 - FileServer - INFO - Client connection closed.
+2026-11-29 21:41:55,463 - FileServer - INFO - Connection established with ('127.0.0.1', 51481)
+2026-11-29 21:41:55,465 - FileServer - INFO - Client connection closed.
+2026-11-29 22:47:52,828 - FileServer - INFO - Server manually stopped.
+2026-11-29 22:47:52,829 - FileServer - INFO - Server socket closed.
+2026-11-29 22:47:52,829 - FileServer - INFO - Server shutting down. 
+2026-11-29 22:47:57,775 - FileServer - INFO - Initializing Secure File Sharing Server...
+2026-11-29 22:47:57,776 - FileServer - DEBUG - MAx COnnections Possible: 5
+2026-11-29 22:47:57,776 - FileServer - INFO - Initializing databse schema...
+2026-11-29 22:47:57,778 - FileServer - INFO - Database table created successfully
+2026-11-29 22:47:57,778 - FileServer - DEBUG - Route added: GET /
+2026-11-29 22:47:57,778 - FileServer - DEBUG - Route added: GET /secret
+2026-11-29 22:47:57,778 - FileServer - DEBUG - Route added: POST /upload
+2026-11-29 22:47:57,778 - FileServer - DEBUG - Route added: GET /about
+2026-11-29 22:47:57,779 - FileServer - DEBUG - Route added: GET /register
+2026-11-29 22:47:57,779 - FileServer - DEBUG - Route added: POST /register
+2026-11-29 22:47:57,779 - FileServer - DEBUG - Route added: GET /login
+2026-11-29 22:47:57,779 - FileServer - DEBUG - Route added: POST /login
+2026-11-29 22:47:57,779 - FileServer - DEBUG - Route added: GET /favicon.ico
+2026-11-29 22:47:57,780 - FileServer - INFO - Server is now listening on 127.0.0.1:8080
+2026-11-29 22:47:57,780 - FileServer - INFO - Waiting for a client to connect...
+2026-11-29 22:48:13,574 - FileServer - INFO - Connection established with ('127.0.0.1', 57905)
+2026-11-29 22:48:15,585 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:48:15,600 - FileServer - INFO - Client connection closed.
+2026-11-29 22:48:16,557 - FileServer - INFO - Connection established with ('127.0.0.1', 49670)
+2026-11-29 22:48:16,600 - FileServer - INFO - Client connection closed.
+2026-11-29 22:48:16,602 - FileServer - INFO - Connection established with ('127.0.0.1', 64656)
+2026-11-29 22:48:18,613 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:48:18,615 - FileServer - INFO - Client connection closed.
+2026-11-29 22:48:21,223 - FileServer - INFO - Connection established with ('127.0.0.1', 50220)
+2026-11-29 22:48:21,227 - FileServer - INFO - Client connection closed.
+2026-11-29 22:48:21,228 - FileServer - INFO - Connection established with ('127.0.0.1', 56743)
+2026-11-29 22:48:23,233 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:48:23,234 - FileServer - INFO - Client connection closed.
+2026-11-29 22:48:28,354 - FileServer - INFO - Connection established with ('127.0.0.1', 59320)
+2026-11-29 22:48:30,360 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:48:30,361 - FileServer - INFO - Client connection closed.
+2026-11-29 22:48:30,362 - FileServer - INFO - Connection established with ('127.0.0.1', 53863)
+2026-11-29 22:48:32,371 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:48:32,373 - FileServer - INFO - Client connection closed.
+2026-11-29 22:48:35,501 - FileServer - INFO - Connection established with ('127.0.0.1', 55479)
+2026-11-29 22:48:35,505 - FileServer - INFO - Client connection closed.
+2026-11-29 22:48:35,505 - FileServer - INFO - Connection established with ('127.0.0.1', 50374)
+2026-11-29 22:48:37,502 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:48:37,503 - FileServer - INFO - Client connection closed.
+2026-11-29 22:48:45,972 - FileServer - INFO - Connection established with ('127.0.0.1', 51395)
+2026-11-29 22:48:47,980 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:48:47,982 - FileServer - INFO - Client connection closed.
+2026-11-29 22:48:47,983 - FileServer - INFO - Connection established with ('127.0.0.1', 49946)
+2026-11-29 22:48:49,984 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:48:49,986 - FileServer - INFO - Client connection closed.
+2026-11-29 22:49:06,700 - FileServer - INFO - Connection established with ('127.0.0.1', 61085)
+2026-11-29 22:49:06,929 - FileServer - INFO - Client connection closed.
+2026-11-29 22:49:06,930 - FileServer - INFO - Connection established with ('127.0.0.1', 57992)
+2026-11-29 22:49:08,949 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:49:08,951 - FileServer - INFO - Client connection closed.
+2026-11-29 22:49:16,229 - FileServer - INFO - Connection established with ('127.0.0.1', 65330)
+2026-11-29 22:49:16,239 - FileServer - INFO - Client connection closed.
+2026-11-29 22:49:16,245 - FileServer - INFO - Connection established with ('127.0.0.1', 54315)
+2026-11-29 22:49:18,247 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:49:18,248 - FileServer - INFO - Client connection closed.
+2026-11-29 22:49:18,248 - FileServer - INFO - Connection established with ('127.0.0.1', 58637)
+2026-11-29 22:49:20,254 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:49:20,257 - FileServer - INFO - Client connection closed.
+2026-11-29 22:50:37,757 - FileServer - INFO - Server manually stopped.
+2026-11-29 22:50:37,758 - FileServer - INFO - Server socket closed.
+2026-11-29 22:50:37,758 - FileServer - INFO - Server shutting down. 
+2026-11-29 22:50:44,669 - FileServer - INFO - Initializing Secure File Sharing Server...
+2026-11-29 22:50:44,670 - FileServer - DEBUG - MAx COnnections Possible: 5
+2026-11-29 22:50:44,670 - FileServer - INFO - Initializing databse schema...
+2026-11-29 22:50:44,670 - FileServer - INFO - Database table created successfully
+2026-11-29 22:50:44,671 - FileServer - DEBUG - Route added: GET /
+2026-11-29 22:50:44,671 - FileServer - DEBUG - Route added: GET /secret
+2026-11-29 22:50:44,671 - FileServer - DEBUG - Route added: POST /upload
+2026-11-29 22:50:44,671 - FileServer - DEBUG - Route added: GET /about
+2026-11-29 22:50:44,671 - FileServer - DEBUG - Route added: GET /register
+2026-11-29 22:50:44,671 - FileServer - DEBUG - Route added: POST /register
+2026-11-29 22:50:44,671 - FileServer - DEBUG - Route added: GET /login
+2026-11-29 22:50:44,671 - FileServer - DEBUG - Route added: POST /login
+2026-11-29 22:50:44,671 - FileServer - DEBUG - Route added: GET /favicon.ico
+2026-11-29 22:50:44,672 - FileServer - INFO - Server is now listening on 127.0.0.1:8080
+2026-11-29 22:50:44,672 - FileServer - INFO - Waiting for a client to connect...
+2026-11-29 22:50:54,521 - FileServer - INFO - Connection established with ('127.0.0.1', 54116)
+2026-11-29 22:50:54,529 - FileServer - INFO - Client connection closed.
+2026-11-29 22:50:54,534 - FileServer - INFO - Connection established with ('127.0.0.1', 62287)
+2026-11-29 22:50:56,538 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:50:56,554 - FileServer - INFO - Client connection closed.
+2026-11-29 22:50:56,555 - FileServer - INFO - Connection established with ('127.0.0.1', 51178)
+2026-11-29 22:50:57,809 - FileServer - INFO - Client connection closed.
+2026-11-29 22:50:57,818 - FileServer - INFO - Connection established with ('127.0.0.1', 55413)
+2026-11-29 22:50:59,825 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:50:59,827 - FileServer - INFO - Client connection closed.
+2026-11-29 22:50:59,827 - FileServer - INFO - Connection established with ('127.0.0.1', 52934)
+2026-11-29 22:51:01,826 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:51:01,827 - FileServer - INFO - Client connection closed.
+2026-11-29 22:51:12,213 - FileServer - INFO - Connection established with ('127.0.0.1', 60006)
+2026-11-29 22:51:12,220 - FileServer - INFO - Client connection closed.
+2026-11-29 22:51:12,224 - FileServer - INFO - Connection established with ('127.0.0.1', 53529)
+2026-11-29 22:51:14,228 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:51:14,230 - FileServer - INFO - Client connection closed.
+2026-11-29 22:51:14,230 - FileServer - INFO - Connection established with ('127.0.0.1', 58349)
+2026-11-29 22:51:16,231 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:51:16,232 - FileServer - INFO - Client connection closed.
+2026-11-29 22:52:32,707 - FileServer - INFO - Server manually stopped.
+2026-11-29 22:52:32,708 - FileServer - INFO - Server socket closed.
+2026-11-29 22:52:32,708 - FileServer - INFO - Server shutting down. 
+2026-11-29 22:55:27,078 - FileServer - INFO - Initializing Secure File Sharing Server...
+2026-11-29 22:55:27,078 - FileServer - DEBUG - MAx COnnections Possible: 5
+2026-11-29 22:55:27,078 - FileServer - INFO - Initializing databse schema...
+2026-11-29 22:55:27,079 - FileServer - INFO - Database table created successfully
+2026-11-29 22:55:27,080 - FileServer - DEBUG - Route added: GET /
+2026-11-29 22:55:27,080 - FileServer - DEBUG - Route added: GET /secret
+2026-11-29 22:55:27,080 - FileServer - DEBUG - Route added: POST /upload
+2026-11-29 22:55:27,080 - FileServer - DEBUG - Route added: GET /about
+2026-11-29 22:55:27,080 - FileServer - DEBUG - Route added: GET /register
+2026-11-29 22:55:27,080 - FileServer - DEBUG - Route added: POST /register
+2026-11-29 22:55:27,080 - FileServer - DEBUG - Route added: GET /login
+2026-11-29 22:55:27,080 - FileServer - DEBUG - Route added: POST /login
+2026-11-29 22:55:27,080 - FileServer - DEBUG - Route added: GET /favicon.ico
+2026-11-29 22:55:27,081 - FileServer - INFO - Server is now listening on 127.0.0.1:8080
+2026-11-29 22:55:27,081 - FileServer - INFO - Waiting for a client to connect...
+2026-11-29 22:55:36,538 - FileServer - INFO - Connection established with ('127.0.0.1', 61844)
+2026-11-29 22:55:36,542 - FileServer - INFO - DEBUG -> GET /register | Body: b'' | Form: {}
+2026-11-29 22:55:36,543 - FileServer - INFO - Client connection closed.
+2026-11-29 22:55:36,547 - FileServer - INFO - Connection established with ('127.0.0.1', 53213)
+2026-11-29 22:55:38,549 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:55:38,556 - FileServer - INFO - Client connection closed.
+2026-11-29 22:55:38,556 - FileServer - INFO - Connection established with ('127.0.0.1', 59730)
+2026-11-29 22:55:40,563 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:55:40,564 - FileServer - INFO - Client connection closed.
+2026-11-29 22:55:46,979 - FileServer - INFO - Connection established with ('127.0.0.1', 64908)
+2026-11-29 22:55:46,987 - FileServer - INFO - DEBUG -> POST /register | Body: b'' | Form: {}
+2026-11-29 22:55:46,988 - FileServer - INFO - Client connection closed.
+2026-11-29 22:55:46,993 - FileServer - INFO - Connection established with ('127.0.0.1', 62179)
+2026-11-29 22:55:48,995 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:55:48,997 - FileServer - INFO - Client connection closed.
+2026-11-29 22:55:48,997 - FileServer - INFO - Connection established with ('127.0.0.1', 58281)
+2026-11-29 22:55:51,010 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = recieve_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 92, in recieve_full_request
+    chunk=client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 22:55:51,012 - FileServer - INFO - Client connection closed.
+2026-11-29 23:00:20,652 - FileServer - INFO - Server manually stopped.
+2026-11-29 23:00:20,652 - FileServer - INFO - Server socket closed.
+2026-11-29 23:00:20,652 - FileServer - INFO - Server shutting down. 
+2026-11-29 23:00:24,666 - FileServer - INFO - Initializing Secure File Sharing Server...
+2026-11-29 23:00:24,666 - FileServer - DEBUG - MAx COnnections Possible: 5
+2026-11-29 23:00:24,666 - FileServer - INFO - Initializing databse schema...
+2026-11-29 23:00:24,667 - FileServer - INFO - Database table created successfully
+2026-11-29 23:00:24,667 - FileServer - DEBUG - Route added: GET /
+2026-11-29 23:00:24,667 - FileServer - DEBUG - Route added: GET /secret
+2026-11-29 23:00:24,667 - FileServer - DEBUG - Route added: POST /upload
+2026-11-29 23:00:24,667 - FileServer - DEBUG - Route added: GET /about
+2026-11-29 23:00:24,668 - FileServer - DEBUG - Route added: GET /register
+2026-11-29 23:00:24,668 - FileServer - DEBUG - Route added: POST /register
+2026-11-29 23:00:24,668 - FileServer - DEBUG - Route added: GET /login
+2026-11-29 23:00:24,668 - FileServer - DEBUG - Route added: POST /login
+2026-11-29 23:00:24,668 - FileServer - DEBUG - Route added: GET /favicon.ico
+2026-11-29 23:00:24,669 - FileServer - INFO - Server is now listening on 127.0.0.1:8080
+2026-11-29 23:00:24,669 - FileServer - INFO - Waiting for a client to connect...
+2026-11-29 23:00:30,485 - FileServer - INFO - Connection established with ('127.0.0.1', 52835)
+2026-11-29 23:00:30,490 - FileServer - INFO - DEBUG -> POST /register | Body: b'' | Form: {}
+2026-11-29 23:00:30,490 - FileServer - INFO - Client connection closed.
+2026-11-29 23:00:30,493 - FileServer - INFO - Connection established with ('127.0.0.1', 63623)
+2026-11-29 23:00:32,502 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:00:32,509 - FileServer - INFO - Client connection closed.
+2026-11-29 23:00:32,509 - FileServer - INFO - Connection established with ('127.0.0.1', 64655)
+2026-11-29 23:00:33,564 - FileServer - INFO - DEBUG -> GET /register | Body: b'' | Form: {}
+2026-11-29 23:00:33,565 - FileServer - INFO - Client connection closed.
+2026-11-29 23:00:33,569 - FileServer - INFO - Connection established with ('127.0.0.1', 51925)
+2026-11-29 23:00:35,572 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:00:35,574 - FileServer - INFO - Client connection closed.
+2026-11-29 23:00:35,575 - FileServer - INFO - Connection established with ('127.0.0.1', 54390)
+2026-11-29 23:00:37,583 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:00:37,585 - FileServer - INFO - Client connection closed.
+2026-11-29 23:00:42,427 - FileServer - INFO - Connection established with ('127.0.0.1', 58602)
+2026-11-29 23:00:42,434 - FileServer - INFO - DEBUG -> POST /register | Body: b'' | Form: {}
+2026-11-29 23:00:42,435 - FileServer - INFO - Client connection closed.
+2026-11-29 23:00:42,437 - FileServer - INFO - Connection established with ('127.0.0.1', 56715)
+2026-11-29 23:00:44,441 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:00:44,442 - FileServer - INFO - Client connection closed.
+2026-11-29 23:00:44,442 - FileServer - INFO - Connection established with ('127.0.0.1', 49273)
+2026-11-29 23:00:46,445 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:00:46,447 - FileServer - INFO - Client connection closed.
+2026-11-29 23:03:27,312 - FileServer - INFO - Server manually stopped.
+2026-11-29 23:03:27,313 - FileServer - INFO - Server socket closed.
+2026-11-29 23:03:27,313 - FileServer - INFO - Server shutting down. 
+2026-11-29 23:03:29,314 - FileServer - INFO - Initializing Secure File Sharing Server...
+2026-11-29 23:03:29,314 - FileServer - DEBUG - MAx COnnections Possible: 5
+2026-11-29 23:03:29,314 - FileServer - INFO - Initializing databse schema...
+2026-11-29 23:03:29,315 - FileServer - INFO - Database table created successfully
+2026-11-29 23:03:29,315 - FileServer - DEBUG - Route added: GET /
+2026-11-29 23:03:29,315 - FileServer - DEBUG - Route added: GET /secret
+2026-11-29 23:03:29,315 - FileServer - DEBUG - Route added: POST /upload
+2026-11-29 23:03:29,315 - FileServer - DEBUG - Route added: GET /about
+2026-11-29 23:03:29,316 - FileServer - DEBUG - Route added: GET /register
+2026-11-29 23:03:29,316 - FileServer - DEBUG - Route added: POST /register
+2026-11-29 23:03:29,316 - FileServer - DEBUG - Route added: GET /login
+2026-11-29 23:03:29,316 - FileServer - DEBUG - Route added: POST /login
+2026-11-29 23:03:29,316 - FileServer - DEBUG - Route added: GET /favicon.ico
+2026-11-29 23:03:29,317 - FileServer - INFO - Server is now listening on 127.0.0.1:8080
+2026-11-29 23:03:29,317 - FileServer - INFO - Waiting for a client to connect...
+2026-11-29 23:03:34,258 - FileServer - INFO - Connection established with ('127.0.0.1', 62961)
+2026-11-29 23:03:34,263 - FileServer - INFO - DEBUG -> GET /register | Body: b'' | Form: {}
+2026-11-29 23:03:34,264 - FileServer - INFO - DEBUG HEADERS -> {'host': '127.0.0.1:8080', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en-IN;q=0.9,en;q=0.8', 'cookie': 'session_id=e1865741ae786d9f13abf73eb48314f7cdbf281ae8a0a4d719a8c272a4f5321e'}
+2026-11-29 23:03:34,264 - FileServer - INFO - DEBUG -> GET /register | Body: b'' | Form: {}
+2026-11-29 23:03:34,265 - FileServer - INFO - Client connection closed.
+2026-11-29 23:03:34,269 - FileServer - INFO - Connection established with ('127.0.0.1', 50392)
+2026-11-29 23:03:36,275 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:03:36,291 - FileServer - INFO - Client connection closed.
+2026-11-29 23:03:36,292 - FileServer - INFO - Connection established with ('127.0.0.1', 52765)
+2026-11-29 23:03:38,292 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:03:38,293 - FileServer - INFO - Client connection closed.
+2026-11-29 23:03:42,714 - FileServer - INFO - Connection established with ('127.0.0.1', 64655)
+2026-11-29 23:03:42,722 - FileServer - INFO - DEBUG -> POST /register | Body: b'' | Form: {}
+2026-11-29 23:03:42,723 - FileServer - INFO - DEBUG HEADERS -> {'host': '127.0.0.1:8080', 'connection': 'keep-alive', 'content-length': '29', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 'origin': 'http://127.0.0.1:8080', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'referer': 'http://127.0.0.1:8080/register', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en-IN;q=0.9,en;q=0.8', 'cookie': 'session_id=e1865741ae786d9f13abf73eb48314f7cdbf281ae8a0a4d719a8c272a4f5321e'}
+2026-11-29 23:03:42,723 - FileServer - INFO - DEBUG -> POST /register | Body: b'' | Form: {}
+2026-11-29 23:03:42,724 - FileServer - INFO - Client connection closed.
+2026-11-29 23:03:42,730 - FileServer - INFO - Connection established with ('127.0.0.1', 61918)
+2026-11-29 23:03:44,730 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:03:44,732 - FileServer - INFO - Client connection closed.
+2026-11-29 23:03:44,732 - FileServer - INFO - Connection established with ('127.0.0.1', 49398)
+2026-11-29 23:03:46,733 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:03:46,735 - FileServer - INFO - Client connection closed.
+2026-11-29 23:05:00,993 - FileServer - INFO - Connection established with ('127.0.0.1', 52440)
+2026-11-29 23:05:00,996 - FileServer - INFO - DEBUG -> GET /register | Body: b'' | Form: {}
+2026-11-29 23:05:00,996 - FileServer - INFO - DEBUG HEADERS -> {'host': '127.0.0.1:8080', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en-IN;q=0.9,en;q=0.8', 'cookie': 'session_id=e1865741ae786d9f13abf73eb48314f7cdbf281ae8a0a4d719a8c272a4f5321e'}
+2026-11-29 23:05:00,996 - FileServer - INFO - DEBUG -> GET /register | Body: b'' | Form: {}
+2026-11-29 23:05:00,996 - FileServer - INFO - Client connection closed.
+2026-11-29 23:05:01,000 - FileServer - INFO - Connection established with ('127.0.0.1', 51313)
+2026-11-29 23:05:03,005 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:05:03,007 - FileServer - INFO - Client connection closed.
+2026-11-29 23:05:03,007 - FileServer - INFO - Connection established with ('127.0.0.1', 60624)
+2026-11-29 23:05:05,018 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:05:05,020 - FileServer - INFO - Client connection closed.
+2026-11-29 23:05:14,468 - FileServer - INFO - Connection established with ('127.0.0.1', 63252)
+2026-11-29 23:05:14,476 - FileServer - INFO - DEBUG -> POST /register | Body: b'' | Form: {}
+2026-11-29 23:05:14,477 - FileServer - INFO - DEBUG HEADERS -> {'host': '127.0.0.1:8080', 'connection': 'keep-alive', 'content-length': '27', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 'origin': 'http://127.0.0.1:8080', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'referer': 'http://127.0.0.1:8080/register', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en-IN;q=0.9,en;q=0.8', 'cookie': 'session_id=e1865741ae786d9f13abf73eb48314f7cdbf281ae8a0a4d719a8c272a4f5321e'}
+2026-11-29 23:05:14,478 - FileServer - INFO - DEBUG -> POST /register | Body: b'' | Form: {}
+2026-11-29 23:05:14,478 - FileServer - INFO - Client connection closed.
+2026-11-29 23:05:14,482 - FileServer - INFO - Connection established with ('127.0.0.1', 49702)
+2026-11-29 23:05:16,481 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:05:16,498 - FileServer - INFO - Client connection closed.
+2026-11-29 23:05:16,508 - FileServer - INFO - Connection established with ('127.0.0.1', 62688)
+2026-11-29 23:05:18,510 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:05:18,510 - FileServer - INFO - Client connection closed.
+2026-11-29 23:07:34,671 - FileServer - INFO - Connection established with ('127.0.0.1', 60336)
+2026-11-29 23:07:34,675 - FileServer - INFO - DEBUG -> GET /register | Body: b'' | Form: {}
+2026-11-29 23:07:34,675 - FileServer - INFO - DEBUG HEADERS -> {'host': '127.0.0.1:8080', 'connection': 'keep-alive', 'sec-ch-ua': '"Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en-IN;q=0.9,en;q=0.8', 'cookie': 'session_id=e1865741ae786d9f13abf73eb48314f7cdbf281ae8a0a4d719a8c272a4f5321e'}
+2026-11-29 23:07:34,675 - FileServer - INFO - DEBUG -> GET /register | Body: b'' | Form: {}
+2026-11-29 23:07:34,676 - FileServer - INFO - Client connection closed.
+2026-11-29 23:07:34,681 - FileServer - INFO - Connection established with ('127.0.0.1', 56768)
+2026-11-29 23:07:36,683 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:07:36,685 - FileServer - INFO - Client connection closed.
+2026-11-29 23:07:36,686 - FileServer - INFO - Connection established with ('127.0.0.1', 54270)
+2026-11-29 23:07:38,692 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:07:38,694 - FileServer - INFO - Client connection closed.
+2026-11-29 23:07:40,100 - FileServer - INFO - Connection established with ('127.0.0.1', 60464)
+2026-11-29 23:07:40,104 - FileServer - INFO - DEBUG -> POST /register | Body: b'' | Form: {}
+2026-11-29 23:07:40,104 - FileServer - INFO - DEBUG HEADERS -> {'host': '127.0.0.1:8080', 'connection': 'keep-alive', 'content-length': '27', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 'origin': 'http://127.0.0.1:8080', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'referer': 'http://127.0.0.1:8080/register', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en-IN;q=0.9,en;q=0.8', 'cookie': 'session_id=e1865741ae786d9f13abf73eb48314f7cdbf281ae8a0a4d719a8c272a4f5321e'}
+2026-11-29 23:07:40,104 - FileServer - INFO - DEBUG -> POST /register | Body: b'' | Form: {}
+2026-11-29 23:07:40,105 - FileServer - INFO - Client connection closed.
+2026-11-29 23:07:40,106 - FileServer - INFO - Connection established with ('127.0.0.1', 58056)
+2026-11-29 23:07:42,113 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:07:42,113 - FileServer - INFO - Client connection closed.
+2026-11-29 23:07:42,114 - FileServer - INFO - Connection established with ('127.0.0.1', 52561)
+2026-11-29 23:07:44,119 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:07:44,121 - FileServer - INFO - Client connection closed.
+2026-11-29 23:07:57,222 - FileServer - INFO - Server manually stopped.
+2026-11-29 23:07:57,223 - FileServer - INFO - Server socket closed.
+2026-11-29 23:07:57,223 - FileServer - INFO - Server shutting down. 
+2026-11-29 23:07:58,955 - FileServer - INFO - Initializing Secure File Sharing Server...
+2026-11-29 23:07:58,955 - FileServer - DEBUG - MAx COnnections Possible: 5
+2026-11-29 23:07:58,955 - FileServer - INFO - Initializing databse schema...
+2026-11-29 23:07:58,956 - FileServer - INFO - Database table created successfully
+2026-11-29 23:07:58,956 - FileServer - DEBUG - Route added: GET /
+2026-11-29 23:07:58,956 - FileServer - DEBUG - Route added: GET /secret
+2026-11-29 23:07:58,956 - FileServer - DEBUG - Route added: POST /upload
+2026-11-29 23:07:58,957 - FileServer - DEBUG - Route added: GET /about
+2026-11-29 23:07:58,957 - FileServer - DEBUG - Route added: GET /register
+2026-11-29 23:07:58,957 - FileServer - DEBUG - Route added: POST /register
+2026-11-29 23:07:58,957 - FileServer - DEBUG - Route added: GET /login
+2026-11-29 23:07:58,957 - FileServer - DEBUG - Route added: POST /login
+2026-11-29 23:07:58,957 - FileServer - DEBUG - Route added: GET /favicon.ico
+2026-11-29 23:07:58,958 - FileServer - INFO - Server is now listening on 127.0.0.1:8080
+2026-11-29 23:07:58,958 - FileServer - INFO - Waiting for a client to connect...
+2026-11-29 23:08:07,061 - FileServer - INFO - Connection established with ('127.0.0.1', 60567)
+2026-11-29 23:08:07,065 - FileServer - INFO - Client connection closed.
+2026-11-29 23:08:07,069 - FileServer - INFO - Connection established with ('127.0.0.1', 64655)
+2026-11-29 23:08:09,074 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:08:09,089 - FileServer - INFO - Client connection closed.
+2026-11-29 23:08:09,089 - FileServer - INFO - Connection established with ('127.0.0.1', 53248)
+2026-11-29 23:08:11,079 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:08:11,081 - FileServer - INFO - Client connection closed.
+2026-11-29 23:08:13,112 - FileServer - INFO - Connection established with ('127.0.0.1', 64755)
+2026-11-29 23:08:13,118 - FileServer - DEBUG - Parsed Form Data: {'username': 'Nico', 'password': 'Nico'}
+2026-11-29 23:08:13,332 - FileServer - INFO - Client connection closed.
+2026-11-29 23:08:13,333 - FileServer - INFO - Connection established with ('127.0.0.1', 49274)
+2026-11-29 23:08:15,327 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:08:15,330 - FileServer - INFO - Client connection closed.
+2026-11-29 23:08:22,036 - FileServer - INFO - Connection established with ('127.0.0.1', 59348)
+2026-11-29 23:08:23,199 - FileServer - INFO - Client connection closed.
+2026-11-29 23:08:23,658 - FileServer - INFO - Connection established with ('127.0.0.1', 57792)
+2026-11-29 23:08:25,663 - FileServer - ERROR - Error handling client: timed out
+Traceback (most recent call last):
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 53, in start_server
+    data = receive_full_request(client_socket)
+  File "D:\MCA Project\secure_file_sharing\src\server.py", line 91, in receive_full_request
+    chunk = client_socket.recv(4096)
+TimeoutError: timed out
+2026-11-29 23:08:25,665 - FileServer - INFO - Client connection closed.
+2026-11-29 23:08:32,637 - FileServer - INFO - Connection established with ('127.0.0.1', 53404)
+2026-11-29 23:08:32,642 - FileServer - DEBUG - Parsed Form Data: {'username': 'Nico', 'password': 'Nico'}
+2026-11-29 23:08:32,851 - FileServer - INFO - Client connection closed.
+2026-11-29 23:08:32,851 - FileServer - INFO - Connection established with ('127.0.0.1', 56968)
+2026-11-29 23:08:32,853 - FileServer - INFO - Client connection closed.
+2026-12-02 22:13:03,621 - FileServer - INFO - Initializing Secure File Sharing Server...
+2026-12-02 22:13:03,621 - FileServer - DEBUG - MAx COnnections Possible: 5
+2026-12-02 22:13:03,621 - FileServer - INFO - Initializing databse schema...
+2026-12-02 22:13:03,627 - FileServer - INFO - Database table created successfully
+2026-12-02 22:13:03,627 - FileServer - DEBUG - Route added: GET /
+2026-12-02 22:13:03,627 - FileServer - DEBUG - Route added: GET /secret
+2026-12-02 22:13:03,627 - FileServer - DEBUG - Route added: POST /upload
+2026-12-02 22:13:03,627 - FileServer - DEBUG - Route added: GET /about
+2026-12-02 22:13:03,627 - FileServer - DEBUG - Route added: GET /register
+2026-12-02 22:13:03,627 - FileServer - DEBUG - Route added: POST /register
+2026-12-02 22:13:03,627 - FileServer - DEBUG - Route added: GET /login
+2026-12-02 22:13:03,627 - FileServer - DEBUG - Route added: POST /login
+2026-12-02 22:13:03,628 - FileServer - DEBUG - Route added: GET /favicon.ico
+2026-12-02 22:13:03,629 - FileServer - INFO - Server is now listening on 127.0.0.1:8080
+2026-12-02 22:13:03,629 - FileServer - INFO - Waiting for a client to connect...
+2026-12-02 22:13:13,640 - FileServer - INFO - Connection established with ('127.0.0.1', 65108)
+2026-12-02 22:13:13,662 - FileServer - INFO - Client connection closed.
+2026-12-02 22:13:13,663 - FileServer - INFO - Connection established with ('127.0.0.1', 55523)
+2026-12-02 22:13:13,705 - FileServer - INFO - Client connection closed.
+2026-12-02 22:13:47,937 - FileServer - INFO - Server manually stopped.
+2026-12-02 22:13:47,938 - FileServer - INFO - Server socket closed.
+2026-12-02 22:13:47,938 - FileServer - INFO - Server shutting down. 

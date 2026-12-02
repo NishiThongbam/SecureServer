@@ -87,3 +87,21 @@ def create_user(username:str, plain_text_password:str)-> bool:
         conn.close()
 
 
+def verify_user(username: str, plain_text_password:str)->bool:
+    """Checks if username exists and password matches"""
+    conn=get_connection()
+    cursor=conn.cursor()
+
+    try:
+        cursor.execute("SELECT password_hash FROM users WHERE username = ?", (username,))
+        row=cursor.fetchone()
+        if not row:
+            return False
+
+        stored_hash =row["password_hash"].encode("utf-8")
+        return bcrypt.checkpw(plain_text_password.encode("utf-8"),stored_hash)
+    except Exception as e:
+        logger.error(f"ERror verifying user: {e}",exc_info=True)
+        return False
+    finally:
+        conn.close()
