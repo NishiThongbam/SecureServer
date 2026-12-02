@@ -6,7 +6,7 @@ from src.utils.logger import logger
 # Import our new HTTP classes!
 from src.http.request import HTTPRequest
 from src.http.router import Router
-from src.handlers import handle_home,handle_login,handle_secret,handle_upload_stub, handle_about, handle_register, handle_favicon
+from src.handlers import  handle_dashboard,handle_logout,handle_upload,handle_home,handle_login,handle_secret,handle_upload_stub, handle_about, handle_register, handle_favicon
 
 
 def start_server():
@@ -22,6 +22,9 @@ def start_server():
     router.add_route("GET", "/login", handle_login)
     router.add_route("POST", "/login", handle_login)
     router.add_route("GET", "/favicon.ico", handle_favicon)
+    router.add_route("GET", "/dashboard", handle_dashboard)
+    router.add_route("POST", "/upload", handle_upload)   # Replaces handle_upload_stub
+    router.add_route("POST", "/logout", handle_logout)
 
 
 

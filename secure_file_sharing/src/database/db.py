@@ -38,11 +38,13 @@ def init_db():
         cursor.execute("""
             CREATE TABLE IF NOT EXISTS files (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
-                filename TEXT NOT NULL,
-                internal_filename TEXT UNIQUE NOT NULL,
-                owner_id INTEGER NOT NULL,
+                user_id INTEGER NOT NULL,
+                original_filename TEXT NOT NULL,
+                stored_filename TEXT UNIQUE NOT NULL,
+                file_size INTEGER NOT NULL,
+                
                 uploaded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-                FOREIGN KEY (owner_id) REFERENCES users (id)
+                FOREIGN KEY (user_id) REFERENCES users (id)
             )
         """)
 
@@ -103,5 +105,58 @@ def verify_user(username: str, plain_text_password:str)->bool:
     except Exception as e:
         logger.error(f"ERror verifying user: {e}",exc_info=True)
         return False
+    finally:
+        conn.close()
+
+
+
+def get_user_id(username:str):
+
+    conn=get_connection()
+    cursor=conn.cursor()
+    try:
+        cursor.execute("SELECT id FROM users WHERE username = ?", (username,))
+        row= cursor.fetchone()
+        return row["id"] if row else None
+    finally:
+        conn.close()
+
+def save_file_record(user_id: int , original_filename:str, stored_filename: str, file_size: int)-> bool:
+
+    conn=get_connection()
+    cursor=conn.cursor()
+
+    try:
+        cursor.execute(
+            """
+            INSERT INTO files (user_id, original_filename, stored_filename, file_size)
+            VALUES (?, ?, ?, ?)
+            """,
+            (user_id, original_filename, stored_filename, file_size)
+        )
+
+        conn.commit()
+        return True
+    except Exception as e:
+        logger.error(f"Error saving file record: {e}", exc_info=True)
+        return False
+    finally:
+        conn.close()
+
+def get_user_files(user_id: int) -> list:
+    """Fetches all files uploaded by a specific user, newest first."""
+    conn = get_connection()
+    cursor = conn.cursor()
+    try:
+        cursor.execute(
+            """
+            SELECT id, original_filename, stored_filename, file_size, uploaded_at
+            FROM files
+            WHERE user_id = ?
+            ORDER BY uploaded_at DESC
+            """,
+            (user_id,)
+        )
+        return cursor.fetchall()
     finally:
         conn.close()
